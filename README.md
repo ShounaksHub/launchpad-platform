@@ -1,3 +1,21 @@
+<div align="center">
+  <img src="docs/assets/launchpad-banner.svg" alt="LaunchPad Orbital Logistics Banner" width="100%" />
+  <br /><br />
+  <p>
+    <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React 19" />
+    <img src="https://img.shields.io/badge/Vite-8.3-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+    <img src="https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  </p>
+  <table>
+    <tr>
+      <td width="50%"><img src="src/assets/hero.png" alt="LaunchPad Orbital Visual" width="100%" /></td>
+      <td width="50%"><img src="docs/assets/orbital-telemetry.gif" alt="240-Channel Telemetry Console" width="100%" /></td>
+    </tr>
+  </table>
+</div>
+
+<br />
+
 # LaunchPad — Orbital Logistics & Payload Deployment Platform
 
 Next-generation space-tech platform engineered for mission-critical orbital logistics, automated flight trajectory calculation, satellite telemetry sync, and commercial launch manifest coordination.
