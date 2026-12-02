@@ -48,7 +48,7 @@ Built with **React**, **Tailwind CSS v3.4**, and **Vite**, implementing the **Ae
 
 ### Prerequisites
 
-- Node.js (v18+)
+- Node.js 20.19+ (20.x) or 22.12+ (required by the locked Vite and React plugin versions)
 - npm or pnpm
 
 ### Installation
